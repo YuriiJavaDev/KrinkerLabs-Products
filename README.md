@@ -6,6 +6,8 @@
 
 All of them are free, run online and are in beta.
 
+**Tip:** Ctrl + click (Cmd + click on Mac) opens a game in a new tab.
+
 <a href="https://krinkerlabs.com/play/pinball/"><img src="assets/pinball.webp" width="100%" alt="KrinkerLabs Pinball, beta. Play online."></a>
 
 **[KrinkerLabs Pinball](https://krinkerlabs.com/play/pinball/)**: Free pinball for your computer, played online.
