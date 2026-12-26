@@ -12,13 +12,19 @@ All of them are free, run online and are in beta.
 
 **[KrinkerLabs Pinball](https://krinkerlabs.com/play/pinball/)**: Free pinball for your computer, played online.
 
+---
+
 <a href="https://krinkerlabs.com/play/crossword/"><img src="assets/crossword.webp" width="100%" alt="KrinkerLabs Crossword, beta. Play online."></a>
 
 **[KrinkerLabs Crossword](https://krinkerlabs.com/play/crossword/)**: Free word game: 6,000 words on 43 subjects, laid out on a sphere.
 
+---
+
 <a href="https://krinkerlabs.com/play/breakwall/"><img src="assets/breakwall.webp" width="100%" alt="KrinkerLabs BreakWall, beta. Play online."></a>
 
 **[KrinkerLabs BreakWall](https://krinkerlabs.com/play/breakwall/)**: Free arcade game: brick walls of every shape, 24 levels in three worlds.
+
+---
 
 <a href="https://krinkerlabs.com/play/chess/"><img src="assets/chessai.webp" width="100%" alt="KrinkerLabs ChessAI, beta. Play online."></a>
 
